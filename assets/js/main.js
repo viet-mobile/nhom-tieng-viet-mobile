@@ -44,8 +44,81 @@
     });
   }
 
+  // Detect group (Jeonju vs Iksan)
+  var currentGroup = (window.NhomSchedule && window.NhomSchedule.getCurrentGroup)
+    ? window.NhomSchedule.getCurrentGroup()
+    : "iksan";
+
+  function applyGroupBranding() {
+    if (currentGroup === "jeonju") {
+      document.title = "Nhóm tiếng Việt Jeonju | 전주 베트남어 집단";
+
+      var metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute("content", "Nhóm tiếng Việt Jeonju — 전주 베트남어 집단의 일정, 공지, 자료와 베트남어 학습 정보를 위한 사이트");
+      var ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) ogTitle.setAttribute("content", "Nhóm tiếng Việt Jeonju | 전주 베트남어 집단");
+      var ogDesc = document.querySelector('meta[property="og:description"]');
+      if (ogDesc) ogDesc.setAttribute("content", "Nhóm tiếng Việt Jeonju — 전주 베트남어 집단의 일정, 공지, 자료와 베트남어 학습 정보를 위한 사이트");
+
+      var brandTitles = document.querySelectorAll(".brand-title");
+      brandTitles.forEach(function (bt) {
+        var vi = bt.querySelector(".vi-text");
+        var ko = bt.querySelector(".ko-text");
+        if (vi) vi.textContent = "Nhóm tiếng Việt Jeonju";
+        if (ko) ko.textContent = "전주 베트남어 집단";
+      });
+
+      var brandSubs = document.querySelectorAll(".brand-subtitle");
+      brandSubs.forEach(function (bs) {
+        var vi = bs.querySelector(".vi-text");
+        var ko = bs.querySelector(".ko-text");
+        if (vi) vi.textContent = "Thứ Ba 19:30 · Chủ Nhật 16:00";
+        if (ko) ko.textContent = "매주 화요일 저녁 7:30 · 매주 일요일 오후 4:00";
+      });
+
+      var footerNotes = document.querySelectorAll(".footer-note");
+      footerNotes.forEach(function (fn) {
+        var vi = fn.querySelector(".vi-text");
+        var ko = fn.querySelector(".ko-text");
+        if (vi) vi.textContent = "Nhóm tiếng Việt Jeonju";
+        if (ko) ko.textContent = "전주 베트남어 집단";
+      });
+
+      var learnBtn = document.querySelector("#hoc-tieng-viet .external-button");
+      if (learnBtn) learnBtn.setAttribute("href", "https://jeonju.hoc.tieng.viet.mobile");
+
+      var footerLearnLink = document.querySelector('.footer-links a[href*="hoc.tieng.viet.mobile"]');
+      if (footerLearnLink) footerLearnLink.setAttribute("href", "https://jeonju.hoc.tieng.viet.mobile");
+
+      var adminLinks = document.querySelectorAll('a[href*="admin.html"]');
+      adminLinks.forEach(function (al) {
+        var hr = al.getAttribute("href");
+        if (hr && hr.indexOf("group=") === -1) {
+          var sep = hr.indexOf("?") === -1 ? "?" : "&";
+          al.setAttribute("href", hr + sep + "group=jeonju");
+        }
+      });
+    }
+
+    // Meeting time badge notice
+    var timeNotice = document.getElementById("meeting-time-notice");
+    if (timeNotice) {
+      var viSpan = timeNotice.querySelector(".vi-text");
+      var koSpan = timeNotice.querySelector(".ko-text");
+      if (currentGroup === "jeonju") {
+        if (viSpan) viSpan.textContent = "⏰ Buổi họp giữa tuần: Thứ Ba 19:30 · Buổi họp cuối tuần: Chủ Nhật 16:00";
+        if (koSpan) koSpan.textContent = "⏰ 주중 집회: 매주 화요일 저녁 7:30 · 주말 집회: 매주 일요일 오후 4:00";
+      } else {
+        if (viSpan) viSpan.textContent = "⏰ Buổi họp giữa tuần: Thứ Năm 19:30 · Buổi họp cuối tuần: Chủ Nhật";
+        if (koSpan) koSpan.textContent = "⏰ 주중 집회: 매주 목요일 저녁 7:30 · 주말 집회: 매주 일요일";
+      }
+    }
+  }
+
+  applyGroupBranding();
+
   var scheduleContainer = document.getElementById("schedule-container");
   if (scheduleContainer && window.NhomSchedule) {
-    window.NhomSchedule.renderTable(scheduleContainer);
+    window.NhomSchedule.renderTable(scheduleContainer, null, currentGroup);
   }
 })();

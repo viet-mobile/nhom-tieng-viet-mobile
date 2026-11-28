@@ -14,6 +14,432 @@
 
   var STORAGE_KEY = "nhom-tieng-viet-iksan-schedule-v1";
 
+  /* ---- 전주 베트남어 집단 (Jeonju) 일정 데이터 ---- */
+  var JEONJU_WEEKDAY_SCHEDULE = [
+  {
+    "month": 12,
+    "day": 8,
+    "year": 2026,
+    "weekday": "화요일",
+    "special": null,
+    "chairman": "anh Huấn(김대훈 형제)",
+    "opening_prayer": "anh Phong(최찬호 형제)",
+    "talk": "anh Bình(김한빈 형제)",
+    "gems": "anh Phong(최찬호 형제)",
+    "reading": "anh Lý(송제홍 형제)",
+    "fs4": [
+      "chị Duyên(이재순 자매)",
+      "chị Bích(김수민 자매)"
+    ],
+    "fs5": [
+      "em Thanh(김예나 자매)",
+      "chị Mai(쩐응옥마이 자매)"
+    ],
+    "fs6": [
+      "chị Tâm(김소영 자매)",
+      "chị Thương(김영임 자매)"
+    ],
+    "fs7": [],
+    "closing": "anh Huấn(김대훈 형제)"
+  },
+  {
+    "month": 12,
+    "day": 15,
+    "year": 2026,
+    "weekday": "화요일",
+    "special": null,
+    "chairman": "anh Bình(김한빈 형제)",
+    "opening_prayer": "anh Bình(김한빈 형제)",
+    "talk": "anh Trường(김종현 형제)",
+    "gems": "anh Lý(송제홍 형제)",
+    "reading": "anh Phong(최찬호 형제)",
+    "fs4": [
+      "chị Duyên(이재순 자매)",
+      "em Thanh(김예나 자매)"
+    ],
+    "fs5": [
+      "chị Bích(김수민 자매)",
+      "chị Mai(쩐응옥마이 자매)"
+    ],
+    "fs6": [
+      "chị Tâm(김소영 자매)",
+      "chị Thương(김영임 자매)"
+    ],
+    "fs7": [],
+    "closing": "anh Trường(김종현 형제)"
+  },
+  {
+    "month": 12,
+    "day": 22,
+    "year": 2026,
+    "weekday": "화요일",
+    "special": null,
+    "chairman": "anh Duy(박준우 형제)",
+    "opening_prayer": "anh Duy(박준우 형제)",
+    "talk": "anh Huấn(김대훈 형제)",
+    "gems": "anh Lý(송제홍 형제)",
+    "reading": "anh Phong(최찬호 형제)",
+    "fs4": [
+      "chị Duyên(이재순 자매)",
+      "chị Mai(쩐응옥마이 자매)"
+    ],
+    "fs5": [
+      "chị Bích(김수민 자매)",
+      "em Thanh(김예나 자매)"
+    ],
+    "fs6": [
+      "chị Tâm(김소영 자매)",
+      "chị Thương(김영임 자매)"
+    ],
+    "fs7": [],
+    "closing": "anh Lý(송제홍 형제)"
+  },
+  {
+    "month": 12,
+    "day": 29,
+    "year": 2026,
+    "weekday": "화요일",
+    "special": null,
+    "chairman": "anh Trường(김종현 형제)",
+    "opening_prayer": "anh Phong(최찬호 형제)",
+    "talk": "anh Duy(박준우 형제)",
+    "gems": "anh Phong(최찬호 형제)",
+    "reading": "anh Lý(송제홍 형제)",
+    "fs4": [
+      "chị Duyên(이재순 자매)",
+      "chị Tâm(김소영 자매)"
+    ],
+    "fs5": [
+      "chị Bích(김수민 자매)",
+      "chị Thương(김영임 자매)"
+    ],
+    "fs6": [
+      "em Thanh(김예나 자매)",
+      "chị Mai(쩐응옥마이 자매)"
+    ],
+    "fs7": [],
+    "closing": "anh Huấn(김대훈 형제)"
+  },
+  {
+    "month": 1,
+    "day": 5,
+    "year": 2027,
+    "weekday": "화요일",
+    "special": null,
+    "chairman": "anh Bình(김한빈 형제)",
+    "opening_prayer": "anh Dũng(박철현 형제)",
+    "talk": "anh Trường(김종현 형제)",
+    "gems": "anh Đạo(한도희 형제)",
+    "reading": "anh Pháp(김종배 형제)",
+    "fs4": [
+      "anh Tín(김재윤 형제)",
+      "anh Hiếu(박정환 형제)"
+    ],
+    "fs5": [
+      "chị Khánh(오호경 자매)",
+      "chị Xuân(최미순 자매)"
+    ],
+    "fs6": [
+      "chị Hiền(원혜진 자매)",
+      "em Na(박유나 자매)"
+    ],
+    "fs7": [],
+    "closing": "anh Huy(한상현 형제)"
+  },
+  {
+    "month": 1,
+    "day": 12,
+    "year": 2027,
+    "weekday": "화요일",
+    "special": null,
+    "chairman": "anh Huấn(김대훈 형제)",
+    "opening_prayer": "anh Đạo(한도희 형제)",
+    "talk": "anh Bình(김한빈 형제)",
+    "gems": "anh Minh(이종명 형제)",
+    "reading": "anh Phước(김동주 형제)",
+    "fs4": [
+      "chị Vy(이서희 자매)",
+      "chị Xuyến(이수연 자매)"
+    ],
+    "fs5": [
+      "chị Ngọc(이주옥 자매)",
+      "em Vui(이제희 자매)"
+    ],
+    "fs6": [
+      "em Nga(이제아 자매)",
+      "chị Châu(최영주 자매)"
+    ],
+    "fs7": [],
+    "closing": "anh Pháp(김종배 형제)"
+  },
+  {
+    "month": 1,
+    "day": 19,
+    "year": 2027,
+    "weekday": "화요일",
+    "special": null,
+    "chairman": "anh Phong(최찬호 형제)",
+    "opening_prayer": "anh Phước(김동주 형제)",
+    "talk": "anh Huấn(김대훈 형제)",
+    "gems": "anh Tín(김재윤 형제)",
+    "reading": "anh Hiếu(박정환 형제)",
+    "fs4": [
+      "chị Quyên(서주연 자매)",
+      "em Du(한정우 형제)"
+    ],
+    "fs5": [
+      "chị Hoa(유계화 자매)",
+      "chị Khánh(오호경 자매)"
+    ],
+    "fs6": [
+      "anh Dũng(박철현 형제)",
+      "anh Minh(이종명 형제)"
+    ],
+    "fs7": [],
+    "closing": "anh Huy(한상현 형제)"
+  },
+  {
+    "month": 1,
+    "day": 26,
+    "year": 2027,
+    "weekday": "화요일",
+    "special": null,
+    "chairman": "anh Duy(박준우 형제)",
+    "opening_prayer": "anh Tín(김재윤 형제)",
+    "talk": "anh Phong(최찬호 형제)",
+    "gems": "anh Pháp(김종배 형제)",
+    "reading": "anh Đạo(한도희 형제)",
+    "fs4": [
+      "chị Xuân(최미순 자매)",
+      "chị Hiền(원혜진 자매)"
+    ],
+    "fs5": [
+      "em Na(박유나 자매)",
+      "chị Vy(이서희 자매)"
+    ],
+    "fs6": [
+      "chị Xuyến(이수연 자매)",
+      "chị Ngọc(이주옥 자매)"
+    ],
+    "fs7": [
+      "em Vui(이제희 자매)",
+      "em Nga(이제아 자매)"
+    ],
+    "closing": "anh Hiếu(박정환 형제)"
+  },
+  {
+    "month": 2,
+    "day": 2,
+    "year": 2027,
+    "weekday": "화요일",
+    "special": null,
+    "chairman": "anh Trường(김종현 형제)",
+    "opening_prayer": "anh Đạo(한도희 형제)",
+    "talk": "anh Duy(박준우 형제)",
+    "gems": "anh Dũng(박철현 형제)",
+    "reading": "anh Huy(한상현 형제)",
+    "fs4": [
+      "chị Châu(최영주 자매)",
+      "chị Quyên(서주연 자매)"
+    ],
+    "fs5": [
+      "em Du(한정우 형제)",
+      "anh Phước(김동주 형제)"
+    ],
+    "fs6": [
+      "anh Minh(이종명 형제)"
+    ],
+    "fs7": [],
+    "closing": "anh Pháp(김종배 형제)"
+  },
+  {
+    "month": 2,
+    "day": 9,
+    "year": 2027,
+    "weekday": "화요일",
+    "special": null,
+    "chairman": "anh Bình(김한빈 형제)",
+    "opening_prayer": "anh Minh(이종명 형제)",
+    "talk": "anh Trường(김종현 형제)",
+    "gems": "anh Hiếu(박정환 형제)",
+    "reading": "anh Tín(김재윤 형제)",
+    "fs4": [
+      "chị Hoa(유계화 자매)",
+      "chị Xuân(최미순 자매)"
+    ],
+    "fs5": [
+      "chị Khánh(오호경 자매)",
+      "chị Hiền(원혜진 자매)"
+    ],
+    "fs6": [
+      "em Na(박유나 자매)",
+      "chị Xuyến(이수연 자매)"
+    ],
+    "fs7": [],
+    "closing": "anh Dũng(박철현 형제)"
+  },
+  {
+    "month": 2,
+    "day": 16,
+    "year": 2027,
+    "weekday": "화요일",
+    "special": null,
+    "chairman": "anh Huấn(김대훈 형제)",
+    "opening_prayer": "anh Tín(김재윤 형제)",
+    "talk": "anh Bình(김한빈 형제)",
+    "gems": "anh Huy(한상현 형제)",
+    "reading": "anh Phước(김동주 형제)",
+    "fs4": [
+      "chị Vy(이서희 자매)",
+      "chị Ngọc(이주옥 자매)"
+    ],
+    "fs5": [
+      "em Vui(이제희 자매)",
+      "chị Châu(최영주 자매)"
+    ],
+    "fs6": [
+      "em Du(한정우 형제)"
+    ],
+    "fs7": [],
+    "closing": "anh Hiếu(박정환 형제)"
+  }
+];
+
+  var JEONJU_WEEKEND_SCHEDULE = [
+  {
+    "month": 12,
+    "day": 13,
+    "year": 2026,
+    "chairman": "미정",
+    "talkKo": "JW스트림",
+    "talkVi": "JW Stream",
+    "speaker": "",
+    "wtConductor": "anh Bình(김한빈 형제)",
+    "wtReader": "미정",
+    "closing": "미정"
+  },
+  {
+    "month": 12,
+    "day": 20,
+    "year": 2026,
+    "chairman": "미정",
+    "talkKo": "JW스트림",
+    "talkVi": "JW Stream",
+    "speaker": "",
+    "wtConductor": "anh Bình(김한빈 형제)",
+    "wtReader": "미정",
+    "closing": "미정"
+  },
+  {
+    "month": 12,
+    "day": 27,
+    "year": 2026,
+    "chairman": "미정",
+    "talkKo": "JW스트림",
+    "talkVi": "JW Stream",
+    "speaker": "",
+    "wtConductor": "anh Bình(김한빈 형제)",
+    "wtReader": "미정",
+    "closing": "미정"
+  },
+  {
+    "month": 1,
+    "day": 3,
+    "year": 2027,
+    "chairman": "미정",
+    "talkKo": "JW스트림",
+    "talkVi": "JW Stream",
+    "speaker": "",
+    "wtConductor": "anh Bình(김한빈 형제)",
+    "wtReader": "미정",
+    "closing": "미정"
+  },
+  {
+    "month": 1,
+    "day": 10,
+    "year": 2027,
+    "chairman": "미정",
+    "talkKo": "JW스트림",
+    "talkVi": "JW Stream",
+    "speaker": "",
+    "wtConductor": "anh Bình(김한빈 형제)",
+    "wtReader": "미정",
+    "closing": "미정"
+  },
+  {
+    "month": 1,
+    "day": 17,
+    "year": 2027,
+    "chairman": "미정",
+    "talkKo": "JW스트림",
+    "talkVi": "JW Stream",
+    "speaker": "",
+    "wtConductor": "anh Bình(김한빈 형제)",
+    "wtReader": "미정",
+    "closing": "미정"
+  },
+  {
+    "month": 1,
+    "day": 24,
+    "year": 2027,
+    "chairman": "미정",
+    "talkKo": "JW스트림",
+    "talkVi": "JW Stream",
+    "speaker": "",
+    "wtConductor": "anh Bình(김한빈 형제)",
+    "wtReader": "미정",
+    "closing": "미정"
+  },
+  {
+    "month": 1,
+    "day": 31,
+    "year": 2027,
+    "chairman": "미정",
+    "talkKo": "JW스트림",
+    "talkVi": "JW Stream",
+    "speaker": "",
+    "wtConductor": "anh Bình(김한빈 형제)",
+    "wtReader": "미정",
+    "closing": "미정"
+  },
+  {
+    "month": 2,
+    "day": 7,
+    "year": 2027,
+    "chairman": "미정",
+    "talkKo": "JW스트림",
+    "talkVi": "JW Stream",
+    "speaker": "",
+    "wtConductor": "anh Bình(김한빈 형제)",
+    "wtReader": "미정",
+    "closing": "미정"
+  },
+  {
+    "month": 2,
+    "day": 14,
+    "year": 2027,
+    "chairman": "미정",
+    "talkKo": "JW스트림",
+    "talkVi": "JW Stream",
+    "speaker": "",
+    "wtConductor": "anh Bình(김한빈 형제)",
+    "wtReader": "미정",
+    "closing": "미정"
+  },
+  {
+    "month": 2,
+    "day": 21,
+    "year": 2027,
+    "chairman": "미정",
+    "talkKo": "JW스트림",
+    "talkVi": "JW Stream",
+    "speaker": "",
+    "wtConductor": "anh Bình(김한빈 형제)",
+    "wtReader": "미정",
+    "closing": "미정"
+  }
+];
+
   var DEFAULT_SCHEDULE = [
     { month: 9, day: 17, year: 2026, weekday: null, special: null,
       chairman: "정명훈 (Huân)", talk: "비디오 (Video)", gems: "최찬 (Kiên)", reading: "김현일 (Bảo)",
@@ -526,39 +952,90 @@
       wtConductor: "김현일 (Bảo)", wtReader: "최재호 (Tín)", closing: "이주복 (Trung)" }
   ];
 
-  function load() {
+  function getCurrentGroup() {
+    if (typeof window === "undefined") return "iksan";
+    var host = (window.location.hostname || "").toLowerCase();
+    if (host.indexOf("jeonju") !== -1) return "jeonju";
     try {
-      var raw = localStorage.getItem(STORAGE_KEY);
+      var params = new URLSearchParams(window.location.search || "");
+      if (params.get("group") === "jeonju") return "jeonju";
+    } catch (e) {}
+    var path = (window.location.pathname || "").toLowerCase();
+    if (path.indexOf("/jeonju") !== -1) return "jeonju";
+    return "iksan";
+  }
+
+  function getEffective(group) {
+    group = group || getCurrentGroup();
+    var storageKey = group === "jeonju" ? "nhom-tieng-viet-jeonju-schedule-v1" : "nhom-tieng-viet-iksan-schedule-v1";
+    var defaultData = group === "jeonju" ? JEONJU_WEEKDAY_SCHEDULE : DEFAULT_SCHEDULE;
+    try {
+      var raw = localStorage.getItem(storageKey);
       if (raw) {
-        return JSON.parse(raw);
+        var parsed = JSON.parse(raw);
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          return parsed;
+        }
       }
-    } catch (e) {
-      /* ignore corrupt/blocked storage */
-    }
-    return null;
+    } catch (e) {}
+    return defaultData;
   }
 
-  function getEffective() {
-    var loaded = load();
-    return loaded && loaded.length ? loaded : DEFAULT_SCHEDULE;
-  }
-
-  function isOverridden() {
-    return load() !== null;
-  }
-
-  function save(data) {
+  function getEffectiveWeekend(group) {
+    group = group || getCurrentGroup();
+    var storageKey = group === "jeonju" ? "nhom-tieng-viet-jeonju-weekend-v1" : "nhom-tieng-viet-iksan-weekend-v1";
+    var defaultData = group === "jeonju" ? JEONJU_WEEKEND_SCHEDULE : WEEKEND_SCHEDULE;
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+      var raw = localStorage.getItem(storageKey);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          return parsed;
+        }
+      }
+    } catch (e) {}
+    return defaultData;
+  }
+
+  function isOverridden(group) {
+    group = group || getCurrentGroup();
+    var storageKey = group === "jeonju" ? "nhom-tieng-viet-jeonju-schedule-v1" : "nhom-tieng-viet-iksan-schedule-v1";
+    try {
+      return localStorage.getItem(storageKey) !== null;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function save(data, group) {
+    group = group || getCurrentGroup();
+    var storageKey = group === "jeonju" ? "nhom-tieng-viet-jeonju-schedule-v1" : "nhom-tieng-viet-iksan-schedule-v1";
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(data));
       return true;
     } catch (e) {
       return false;
     }
   }
 
-  function reset() {
+  function saveWeekend(data, group) {
+    group = group || getCurrentGroup();
+    var storageKey = group === "jeonju" ? "nhom-tieng-viet-jeonju-weekend-v1" : "nhom-tieng-viet-iksan-weekend-v1";
     try {
-      localStorage.removeItem(STORAGE_KEY);
+      localStorage.setItem(storageKey, JSON.stringify(data));
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function reset(group) {
+    group = group || getCurrentGroup();
+    var k1 = group === "jeonju" ? "nhom-tieng-viet-jeonju-schedule-v1" : "nhom-tieng-viet-iksan-schedule-v1";
+    var k2 = group === "jeonju" ? "nhom-tieng-viet-jeonju-weekend-v1" : "nhom-tieng-viet-iksan-weekend-v1";
+    try {
+      localStorage.removeItem(k1);
+      localStorage.removeItem(k2);
       return true;
     } catch (e) {
       return false;
@@ -806,7 +1283,17 @@
       tr.appendChild(eventTd);
       return;
     }
-    tr.appendChild(nameCell(row.chairman));
+    if (row.opening_prayer && row.opening_prayer !== row.chairman) {
+      var tdChair = el("td", { className: "col-chair" });
+      appendNameLines(tdChair, row.chairman);
+      var prayEl = el("div", { className: "cell-note", style: "margin-top:0.3em;border-top:1px dashed var(--color-border);padding-top:0.2em;" });
+      prayEl.appendChild(el("span", { className: "name-sub", text: "기도: " }));
+      appendNameLines(prayEl, row.opening_prayer);
+      tdChair.appendChild(prayEl);
+      tr.appendChild(tdChair);
+    } else {
+      tr.appendChild(nameCell(row.chairman));
+    }
     tr.appendChild(nameCell(row.talk, "cell-treasure"));
     tr.appendChild(nameCell(row.gems, "cell-treasure"));
     tr.appendChild(nameCell(row.reading, "cell-treasure"));
@@ -814,17 +1301,24 @@
     tr.appendChild(multiCell(row.fs5));
     tr.appendChild(multiCell(row.fs6));
     tr.appendChild(multiCell(row.fs7));
-    tr.appendChild(el("td"));
+    tr.appendChild(row.closing ? nameCell(row.closing) : el("td"));
   }
 
   /* 주중 모임 + 주말 모임을 날짜순 하나의 표로 렌더링 */
-  function renderTable(container, data) {
+  function renderTable(container, data, group) {
     if (!container) return;
+    group = group || getCurrentGroup();
     var today = new Date();
     today.setHours(0, 0, 0, 0);
-    var items = mergeMeetings(data || getEffective(), WEEKEND_SCHEDULE, today).filter(function (item) {
+    var weekdayData = data || getEffective(group);
+    var weekendData = getEffectiveWeekend(group);
+    var allMerged = mergeMeetings(weekdayData, weekendData, today);
+    var items = allMerged.filter(function (item) {
       return item.time >= today.getTime();
     });
+    if (!items.length) {
+      items = allMerged;
+    }
     container.textContent = "";
 
     var wrapper = el("div", { className: "schedule-scroll" });
@@ -906,9 +1400,14 @@
   global.NhomSchedule = {
     WEEKEND_SCHEDULE: WEEKEND_SCHEDULE,
     DEFAULT_SCHEDULE: DEFAULT_SCHEDULE,
+    JEONJU_WEEKDAY_SCHEDULE: JEONJU_WEEKDAY_SCHEDULE,
+    JEONJU_WEEKEND_SCHEDULE: JEONJU_WEEKEND_SCHEDULE,
+    getCurrentGroup: getCurrentGroup,
     getEffective: getEffective,
+    getEffectiveWeekend: getEffectiveWeekend,
     isOverridden: isOverridden,
     save: save,
+    saveWeekend: saveWeekend,
     reset: reset,
     renderTable: renderTable,
     filterUpcoming: filterUpcoming
