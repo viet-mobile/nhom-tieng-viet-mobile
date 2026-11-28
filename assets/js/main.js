@@ -45,9 +45,11 @@
   }
 
   // Detect group (Jeonju vs Iksan)
-  var currentGroup = (window.NhomSchedule && window.NhomSchedule.getCurrentGroup)
-    ? window.NhomSchedule.getCurrentGroup()
-    : "iksan";
+  var currentGroup = (typeof window !== "undefined" && window.FORCE_GROUP)
+    ? window.FORCE_GROUP
+    : ((window.NhomSchedule && window.NhomSchedule.getCurrentGroup)
+        ? window.NhomSchedule.getCurrentGroup()
+        : "iksan");
 
   function applyGroupBranding() {
     if (currentGroup === "jeonju") {

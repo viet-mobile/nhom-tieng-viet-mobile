@@ -953,15 +953,18 @@
   ];
 
   function getCurrentGroup() {
+    if (typeof window !== "undefined" && window.FORCE_GROUP) return window.FORCE_GROUP;
     if (typeof window === "undefined") return "iksan";
     var host = (window.location.hostname || "").toLowerCase();
     if (host.indexOf("jeonju") !== -1) return "jeonju";
     try {
       var params = new URLSearchParams(window.location.search || "");
       if (params.get("group") === "jeonju") return "jeonju";
+      if (params.get("group") === "iksan") return "iksan";
     } catch (e) {}
     var path = (window.location.pathname || "").toLowerCase();
     if (path.indexOf("/jeonju") !== -1) return "jeonju";
+    if (path.indexOf("/iksan") !== -1) return "iksan";
     return "iksan";
   }
 
