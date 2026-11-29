@@ -16,294 +16,294 @@
 
   /* ---- 전주 베트남어 집단 (Jeonju) 일정 데이터 ---- */
   var JEONJU_WEEKDAY_SCHEDULE = [
-  {
-    "month": 12,
-    "day": 8,
-    "year": 2026,
-    "weekday": "화요일",
-    "special": null,
-    "chairman": "anh Huấn(김대훈 형제)",
-    "opening_prayer": "anh Phong(최찬호 형제)",
-    "talk": "anh Bình(김한빈 형제)",
-    "gems": "anh Phong(최찬호 형제)",
-    "reading": "anh Lý(송제홍 형제)",
-    "fs4": [
-      "chị Duyên(이재순 자매)",
-      "chị Bích(김수민 자매)"
-    ],
-    "fs5": [
-      "em Thanh(김예나 자매)",
-      "chị Mai(쩐응옥마이 자매)"
-    ],
-    "fs6": [
-      "chị Tâm(김소영 자매)",
-      "chị Thương(김영임 자매)"
-    ],
-    "fs7": [],
-    "closing": "anh Huấn(김대훈 형제)"
-  },
-  {
-    "month": 12,
-    "day": 15,
-    "year": 2026,
-    "weekday": "화요일",
-    "special": null,
-    "chairman": "anh Bình(김한빈 형제)",
-    "opening_prayer": "anh Bình(김한빈 형제)",
-    "talk": "anh Trường(김종현 형제)",
-    "gems": "anh Lý(송제홍 형제)",
-    "reading": "anh Phong(최찬호 형제)",
-    "fs4": [
-      "chị Duyên(이재순 자매)",
-      "em Thanh(김예나 자매)"
-    ],
-    "fs5": [
-      "chị Bích(김수민 자매)",
-      "chị Mai(쩐응옥마이 자매)"
-    ],
-    "fs6": [
-      "chị Tâm(김소영 자매)",
-      "chị Thương(김영임 자매)"
-    ],
-    "fs7": [],
-    "closing": "anh Trường(김종현 형제)"
-  },
-  {
-    "month": 12,
-    "day": 22,
-    "year": 2026,
-    "weekday": "화요일",
-    "special": null,
-    "chairman": "anh Duy(박준우 형제)",
-    "opening_prayer": "anh Duy(박준우 형제)",
-    "talk": "anh Huấn(김대훈 형제)",
-    "gems": "anh Lý(송제홍 형제)",
-    "reading": "anh Phong(최찬호 형제)",
-    "fs4": [
-      "chị Duyên(이재순 자매)",
-      "chị Mai(쩐응옥마이 자매)"
-    ],
-    "fs5": [
-      "chị Bích(김수민 자매)",
-      "em Thanh(김예나 자매)"
-    ],
-    "fs6": [
-      "chị Tâm(김소영 자매)",
-      "chị Thương(김영임 자매)"
-    ],
-    "fs7": [],
-    "closing": "anh Lý(송제홍 형제)"
-  },
-  {
-    "month": 12,
-    "day": 29,
-    "year": 2026,
-    "weekday": "화요일",
-    "special": null,
-    "chairman": "anh Trường(김종현 형제)",
-    "opening_prayer": "anh Phong(최찬호 형제)",
-    "talk": "anh Duy(박준우 형제)",
-    "gems": "anh Phong(최찬호 형제)",
-    "reading": "anh Lý(송제홍 형제)",
-    "fs4": [
-      "chị Duyên(이재순 자매)",
-      "chị Tâm(김소영 자매)"
-    ],
-    "fs5": [
-      "chị Bích(김수민 자매)",
-      "chị Thương(김영임 자매)"
-    ],
-    "fs6": [
-      "em Thanh(김예나 자매)",
-      "chị Mai(쩐응옥마이 자매)"
-    ],
-    "fs7": [],
-    "closing": "anh Huấn(김대훈 형제)"
-  },
-  {
-    "month": 1,
-    "day": 5,
-    "year": 2027,
-    "weekday": "화요일",
-    "special": null,
-    "chairman": "anh Bình(김한빈 형제)",
-    "opening_prayer": "anh Dũng(박철현 형제)",
-    "talk": "anh Trường(김종현 형제)",
-    "gems": "anh Đạo(한도희 형제)",
-    "reading": "anh Pháp(김종배 형제)",
-    "fs4": [
-      "anh Tín(김재윤 형제)",
-      "anh Hiếu(박정환 형제)"
-    ],
-    "fs5": [
-      "chị Khánh(오호경 자매)",
-      "chị Xuân(최미순 자매)"
-    ],
-    "fs6": [
-      "chị Hiền(원혜진 자매)",
-      "em Na(박유나 자매)"
-    ],
-    "fs7": [],
-    "closing": "anh Huy(한상현 형제)"
-  },
-  {
-    "month": 1,
-    "day": 12,
-    "year": 2027,
-    "weekday": "화요일",
-    "special": null,
-    "chairman": "anh Huấn(김대훈 형제)",
-    "opening_prayer": "anh Đạo(한도희 형제)",
-    "talk": "anh Bình(김한빈 형제)",
-    "gems": "anh Minh(이종명 형제)",
-    "reading": "anh Phước(김동주 형제)",
-    "fs4": [
-      "chị Vy(이서희 자매)",
-      "chị Xuyến(이수연 자매)"
-    ],
-    "fs5": [
-      "chị Ngọc(이주옥 자매)",
-      "em Vui(이제희 자매)"
-    ],
-    "fs6": [
-      "em Nga(이제아 자매)",
-      "chị Châu(최영주 자매)"
-    ],
-    "fs7": [],
-    "closing": "anh Pháp(김종배 형제)"
-  },
-  {
-    "month": 1,
-    "day": 19,
-    "year": 2027,
-    "weekday": "화요일",
-    "special": null,
-    "chairman": "anh Phong(최찬호 형제)",
-    "opening_prayer": "anh Phước(김동주 형제)",
-    "talk": "anh Huấn(김대훈 형제)",
-    "gems": "anh Tín(김재윤 형제)",
-    "reading": "anh Hiếu(박정환 형제)",
-    "fs4": [
-      "chị Quyên(서주연 자매)",
-      "em Du(한정우 형제)"
-    ],
-    "fs5": [
-      "chị Hoa(유계화 자매)",
-      "chị Khánh(오호경 자매)"
-    ],
-    "fs6": [
-      "anh Dũng(박철현 형제)",
-      "anh Minh(이종명 형제)"
-    ],
-    "fs7": [],
-    "closing": "anh Huy(한상현 형제)"
-  },
-  {
-    "month": 1,
-    "day": 26,
-    "year": 2027,
-    "weekday": "화요일",
-    "special": null,
-    "chairman": "anh Duy(박준우 형제)",
-    "opening_prayer": "anh Tín(김재윤 형제)",
-    "talk": "anh Phong(최찬호 형제)",
-    "gems": "anh Pháp(김종배 형제)",
-    "reading": "anh Đạo(한도희 형제)",
-    "fs4": [
-      "chị Xuân(최미순 자매)",
-      "chị Hiền(원혜진 자매)"
-    ],
-    "fs5": [
-      "em Na(박유나 자매)",
-      "chị Vy(이서희 자매)"
-    ],
-    "fs6": [
-      "chị Xuyến(이수연 자매)",
-      "chị Ngọc(이주옥 자매)"
-    ],
-    "fs7": [
-      "em Vui(이제희 자매)",
-      "em Nga(이제아 자매)"
-    ],
-    "closing": "anh Hiếu(박정환 형제)"
-  },
-  {
-    "month": 2,
-    "day": 2,
-    "year": 2027,
-    "weekday": "화요일",
-    "special": null,
-    "chairman": "anh Trường(김종현 형제)",
-    "opening_prayer": "anh Đạo(한도희 형제)",
-    "talk": "anh Duy(박준우 형제)",
-    "gems": "anh Dũng(박철현 형제)",
-    "reading": "anh Huy(한상현 형제)",
-    "fs4": [
-      "chị Châu(최영주 자매)",
-      "chị Quyên(서주연 자매)"
-    ],
-    "fs5": [
-      "em Du(한정우 형제)",
-      "anh Phước(김동주 형제)"
-    ],
-    "fs6": [
-      "anh Minh(이종명 형제)"
-    ],
-    "fs7": [],
-    "closing": "anh Pháp(김종배 형제)"
-  },
-  {
-    "month": 2,
-    "day": 9,
-    "year": 2027,
-    "weekday": "화요일",
-    "special": null,
-    "chairman": "anh Bình(김한빈 형제)",
-    "opening_prayer": "anh Minh(이종명 형제)",
-    "talk": "anh Trường(김종현 형제)",
-    "gems": "anh Hiếu(박정환 형제)",
-    "reading": "anh Tín(김재윤 형제)",
-    "fs4": [
-      "chị Hoa(유계화 자매)",
-      "chị Xuân(최미순 자매)"
-    ],
-    "fs5": [
-      "chị Khánh(오호경 자매)",
-      "chị Hiền(원혜진 자매)"
-    ],
-    "fs6": [
-      "em Na(박유나 자매)",
-      "chị Xuyến(이수연 자매)"
-    ],
-    "fs7": [],
-    "closing": "anh Dũng(박철현 형제)"
-  },
-  {
-    "month": 2,
-    "day": 16,
-    "year": 2027,
-    "weekday": "화요일",
-    "special": null,
-    "chairman": "anh Huấn(김대훈 형제)",
-    "opening_prayer": "anh Tín(김재윤 형제)",
-    "talk": "anh Bình(김한빈 형제)",
-    "gems": "anh Huy(한상현 형제)",
-    "reading": "anh Phước(김동주 형제)",
-    "fs4": [
-      "chị Vy(이서희 자매)",
-      "chị Ngọc(이주옥 자매)"
-    ],
-    "fs5": [
-      "em Vui(이제희 자매)",
-      "chị Châu(최영주 자매)"
-    ],
-    "fs6": [
-      "em Du(한정우 형제)"
-    ],
-    "fs7": [],
-    "closing": "anh Hiếu(박정환 형제)"
-  }
-];
+    {
+      "month": 12,
+      "day": 8,
+      "year": 2026,
+      "weekday": "화요일",
+      "special": null,
+      "chairman": "anh Huấn(김대훈 형제)",
+      "opening_prayer": "anh Phong(최찬호 형제)",
+      "talk": "anh Bình(김한빈 형제)",
+      "gems": "anh Phong(최찬호 형제)",
+      "reading": "anh Lý(송제홍 형제)",
+      "fs4": [
+        "chị Duyên(이재순 자매)",
+        "chị Bích(김수민 자매)"
+      ],
+      "fs5": [
+        "em Thanh(김예나 자매)",
+        "chị Mai(쩐응옥마이 자매)"
+      ],
+      "fs6": [
+        "chị Tâm(김소영 자매)",
+        "chị Thương(김영임 자매)"
+      ],
+      "fs7": [],
+      "closing": "anh Huấn(김대훈 형제)"
+    },
+    {
+      "month": 12,
+      "day": 15,
+      "year": 2026,
+      "weekday": "화요일",
+      "special": null,
+      "chairman": "anh Bình(김한빈 형제)",
+      "opening_prayer": "anh Bình(김한빈 형제)",
+      "talk": "anh Trường(김종현 형제)",
+      "gems": "anh Lý(송제홍 형제)",
+      "reading": "anh Phong(최찬호 형제)",
+      "fs4": [
+        "chị Duyên(이재순 자매)",
+        "em Thanh(김예나 자매)"
+      ],
+      "fs5": [
+        "chị Bích(김수민 자매)",
+        "chị Mai(쩐응옥마이 자매)"
+      ],
+      "fs6": [
+        "chị Tâm(김소영 자매)",
+        "chị Thương(김영임 자매)"
+      ],
+      "fs7": [],
+      "closing": "anh Trường(김종현 형제)"
+    },
+    {
+      "month": 12,
+      "day": 22,
+      "year": 2026,
+      "weekday": "화요일",
+      "special": null,
+      "chairman": "anh Duy(박준우 형제)",
+      "opening_prayer": "anh Duy(박준우 형제)",
+      "talk": "anh Huấn(김대훈 형제)",
+      "gems": "anh Lý(송제홍 형제)",
+      "reading": "anh Phong(최찬호 형제)",
+      "fs4": [
+        "chị Duyên(이재순 자매)",
+        "chị Mai(쩐응옥마이 자매)"
+      ],
+      "fs5": [
+        "chị Bích(김수민 자매)",
+        "em Thanh(김예나 자매)"
+      ],
+      "fs6": [
+        "chị Tâm(김소영 자매)",
+        "chị Thương(김영임 자매)"
+      ],
+      "fs7": [],
+      "closing": "anh Lý(송제홍 형제)"
+    },
+    {
+      "month": 12,
+      "day": 29,
+      "year": 2026,
+      "weekday": "화요일",
+      "special": null,
+      "chairman": "anh Trường(김종현 형제)",
+      "opening_prayer": "anh Phong(최찬호 형제)",
+      "talk": "anh Duy(박준우 형제)",
+      "gems": "anh Phong(최찬호 형제)",
+      "reading": "anh Lý(송제홍 형제)",
+      "fs4": [
+        "chị Duyên(이재순 자매)",
+        "chị Tâm(김소영 자매)"
+      ],
+      "fs5": [
+        "chị Bích(김수민 자매)",
+        "chị Thương(김영임 자매)"
+      ],
+      "fs6": [
+        "em Thanh(김예나 자매)",
+        "chị Mai(쩐응옥마이 자매)"
+      ],
+      "fs7": [],
+      "closing": "anh Huấn(김대훈 형제)"
+    },
+    {
+      "month": 1,
+      "day": 5,
+      "year": 2027,
+      "weekday": "화요일",
+      "special": null,
+      "chairman": "anh Bình(김한빈 형제)",
+      "opening_prayer": "anh Dũng(박철현 형제)",
+      "talk": "anh Trường(김종현 형제)",
+      "gems": "anh Đạo(한도희 형제)",
+      "reading": "anh Pháp(김종배 형제)",
+      "fs4": [
+        "anh Tín(김재윤 형제)",
+        "anh Phong(최찬호 형제)"
+      ],
+      "fs5": [
+        "chị Khánh(오호경 자매)",
+        "chị Duyên(이재순 자매)"
+      ],
+      "fs6": [
+        "chị Hiền(원혜진 자매)",
+        "chị Bích(김수민 자매)"
+      ],
+      "fs7": [],
+      "closing": "anh Huy(한상현 형제)"
+    },
+    {
+      "month": 1,
+      "day": 12,
+      "year": 2027,
+      "weekday": "화요일",
+      "special": null,
+      "chairman": "anh Huấn(김대훈 형제)",
+      "opening_prayer": "anh Đạo(한도희 형제)",
+      "talk": "anh Bình(김한빈 형제)",
+      "gems": "anh Minh(이종명 형제)",
+      "reading": "anh Phước(김동주 형제)",
+      "fs4": [
+        "chị Vy(이서희 자매)",
+        "em Thanh(김예나 자매)"
+      ],
+      "fs5": [
+        "chị Ngọc(이주옥 자매)",
+        "chị Mai(쩐응옥마이 자매)"
+      ],
+      "fs6": [
+        "em Nga(이제아 자매)",
+        "chị Tâm(김소영 자매)"
+      ],
+      "fs7": [],
+      "closing": "anh Pháp(김종배 형제)"
+    },
+    {
+      "month": 1,
+      "day": 19,
+      "year": 2027,
+      "weekday": "화요일",
+      "special": null,
+      "chairman": "anh Phong(최찬호 형제)",
+      "opening_prayer": "anh Phước(김동주 형제)",
+      "talk": "anh Huấn(김대훈 형제)",
+      "gems": "anh Tín(김재윤 형제)",
+      "reading": "anh Hiếu(박정환 형제)",
+      "fs4": [
+        "chị Quyên(서주연 자매)",
+        "chị Duyên(이재순 자매)"
+      ],
+      "fs5": [
+        "chị Hoa(유계화 자매)",
+        "chị Bích(김수민 자매)"
+      ],
+      "fs6": [
+        "anh Dũng(박철현 형제)",
+        "anh Duy(박준우 형제)"
+      ],
+      "fs7": [],
+      "closing": "anh Huy(한상현 형제)"
+    },
+    {
+      "month": 1,
+      "day": 26,
+      "year": 2027,
+      "weekday": "화요일",
+      "special": null,
+      "chairman": "anh Duy(박준우 형제)",
+      "opening_prayer": "anh Tín(김재윤 형제)",
+      "talk": "anh Phong(최찬호 형제)",
+      "gems": "anh Pháp(김종배 형제)",
+      "reading": "anh Đạo(한도희 형제)",
+      "fs4": [
+        "chị Xuân(최미순 자매)",
+        "em Thanh(김예나 자매)"
+      ],
+      "fs5": [
+        "em Na(박유나 자매)",
+        "chị Mai(쩐응옥마이 자매)"
+      ],
+      "fs6": [
+        "chị Xuyến(이수연 자매)",
+        "chị Tâm(김소영 자매)"
+      ],
+      "fs7": [
+        "em Vui(이제희 자매)",
+        "chị Duyên(이재순 자매)"
+      ],
+      "closing": "anh Hiếu(박정환 형제)"
+    },
+    {
+      "month": 2,
+      "day": 2,
+      "year": 2027,
+      "weekday": "화요일",
+      "special": null,
+      "chairman": "anh Trường(김종현 형제)",
+      "opening_prayer": "anh Đạo(한도희 형제)",
+      "talk": "anh Duy(박준우 형제)",
+      "gems": "anh Dũng(박철현 형제)",
+      "reading": "anh Huy(한상현 형제)",
+      "fs4": [
+        "chị Châu(최영주 자매)",
+        "chị Bích(김수민 자매)"
+      ],
+      "fs5": [
+        "em Du(한정우 형제)",
+        "anh Huấn(김대훈 형제)"
+      ],
+      "fs6": [
+        "anh Minh(이종명 형제)"
+      ],
+      "fs7": [],
+      "closing": "anh Pháp(김종배 형제)"
+    },
+    {
+      "month": 2,
+      "day": 9,
+      "year": 2027,
+      "weekday": "화요일",
+      "special": null,
+      "chairman": "anh Bình(김한빈 형제)",
+      "opening_prayer": "anh Minh(이종명 형제)",
+      "talk": "anh Trường(김종현 형제)",
+      "gems": "anh Hiếu(박정환 형제)",
+      "reading": "anh Tín(김재윤 형제)",
+      "fs4": [
+        "chị Hoa(유계화 자매)",
+        "em Thanh(김예나 자매)"
+      ],
+      "fs5": [
+        "chị Khánh(오호경 자매)",
+        "chị Mai(쩐응옥마이 자매)"
+      ],
+      "fs6": [
+        "em Na(박유나 자매)",
+        "chị Tâm(김소영 자매)"
+      ],
+      "fs7": [],
+      "closing": "anh Dũng(박철현 형제)"
+    },
+    {
+      "month": 2,
+      "day": 16,
+      "year": 2027,
+      "weekday": "화요일",
+      "special": null,
+      "chairman": "anh Huấn(김대훈 형제)",
+      "opening_prayer": "anh Tín(김재윤 형제)",
+      "talk": "anh Bình(김한빈 형제)",
+      "gems": "anh Huy(한상현 형제)",
+      "reading": "anh Phước(김동주 형제)",
+      "fs4": [
+        "chị Vy(이서희 자매)",
+        "chị Duyên(이재순 자매)"
+      ],
+      "fs5": [
+        "em Vui(이제희 자매)",
+        "chị Bích(김수민 자매)"
+      ],
+      "fs6": [
+        "em Du(한정우 형제)"
+      ],
+      "fs7": [],
+      "closing": "anh Hiếu(박정환 형제)"
+    }
+  ];
 
   var JEONJU_WEEKEND_SCHEDULE = [];
 
