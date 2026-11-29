@@ -305,140 +305,7 @@
   }
 ];
 
-  var JEONJU_WEEKEND_SCHEDULE = [
-  {
-    "month": 12,
-    "day": 13,
-    "year": 2026,
-    "chairman": "미정",
-    "talkKo": "JW스트림",
-    "talkVi": "JW Stream",
-    "speaker": "",
-    "wtConductor": "anh Bình(김한빈 형제)",
-    "wtReader": "미정",
-    "closing": "미정"
-  },
-  {
-    "month": 12,
-    "day": 20,
-    "year": 2026,
-    "chairman": "미정",
-    "talkKo": "JW스트림",
-    "talkVi": "JW Stream",
-    "speaker": "",
-    "wtConductor": "anh Bình(김한빈 형제)",
-    "wtReader": "미정",
-    "closing": "미정"
-  },
-  {
-    "month": 12,
-    "day": 27,
-    "year": 2026,
-    "chairman": "미정",
-    "talkKo": "JW스트림",
-    "talkVi": "JW Stream",
-    "speaker": "",
-    "wtConductor": "anh Bình(김한빈 형제)",
-    "wtReader": "미정",
-    "closing": "미정"
-  },
-  {
-    "month": 1,
-    "day": 3,
-    "year": 2027,
-    "chairman": "미정",
-    "talkKo": "JW스트림",
-    "talkVi": "JW Stream",
-    "speaker": "",
-    "wtConductor": "anh Bình(김한빈 형제)",
-    "wtReader": "미정",
-    "closing": "미정"
-  },
-  {
-    "month": 1,
-    "day": 10,
-    "year": 2027,
-    "chairman": "미정",
-    "talkKo": "JW스트림",
-    "talkVi": "JW Stream",
-    "speaker": "",
-    "wtConductor": "anh Bình(김한빈 형제)",
-    "wtReader": "미정",
-    "closing": "미정"
-  },
-  {
-    "month": 1,
-    "day": 17,
-    "year": 2027,
-    "chairman": "미정",
-    "talkKo": "JW스트림",
-    "talkVi": "JW Stream",
-    "speaker": "",
-    "wtConductor": "anh Bình(김한빈 형제)",
-    "wtReader": "미정",
-    "closing": "미정"
-  },
-  {
-    "month": 1,
-    "day": 24,
-    "year": 2027,
-    "chairman": "미정",
-    "talkKo": "JW스트림",
-    "talkVi": "JW Stream",
-    "speaker": "",
-    "wtConductor": "anh Bình(김한빈 형제)",
-    "wtReader": "미정",
-    "closing": "미정"
-  },
-  {
-    "month": 1,
-    "day": 31,
-    "year": 2027,
-    "chairman": "미정",
-    "talkKo": "JW스트림",
-    "talkVi": "JW Stream",
-    "speaker": "",
-    "wtConductor": "anh Bình(김한빈 형제)",
-    "wtReader": "미정",
-    "closing": "미정"
-  },
-  {
-    "month": 2,
-    "day": 7,
-    "year": 2027,
-    "chairman": "미정",
-    "talkKo": "JW스트림",
-    "talkVi": "JW Stream",
-    "speaker": "",
-    "wtConductor": "anh Bình(김한빈 형제)",
-    "wtReader": "미정",
-    "closing": "미정"
-  },
-  {
-    "month": 2,
-    "day": 14,
-    "year": 2027,
-    "chairman": "미정",
-    "talkKo": "JW스트림",
-    "talkVi": "JW Stream",
-    "speaker": "",
-    "wtConductor": "anh Bình(김한빈 형제)",
-    "wtReader": "미정",
-    "closing": "미정"
-  },
-  {
-    "month": 2,
-    "day": 21,
-    "year": 2027,
-    "chairman": "미정",
-    "talkKo": "JW스트림",
-    "talkVi": "JW Stream",
-    "speaker": "",
-    "wtConductor": "anh Bình(김한빈 형제)",
-    "wtReader": "미정",
-    "closing": "미정"
-  }
-];
+  var JEONJU_WEEKEND_SCHEDULE = [];
 
   var DEFAULT_SCHEDULE = [
     { month: 9, day: 17, year: 2026, weekday: null, special: null,
@@ -1307,14 +1174,75 @@
     tr.appendChild(row.closing ? nameCell(row.closing) : el("td"));
   }
 
-  /* 주중 모임 + 주말 모임을 날짜순 하나의 표로 렌더링 */
-  function renderTable(container, data, group) {
+  /* 주중 모임만 표로 렌더링 (주말 모임 머리글/행 제외) */
+  function renderWeekdayTable(container, data, group) {
     if (!container) return;
     group = group || getCurrentGroup();
     var today = new Date();
     today.setHours(0, 0, 0, 0);
     var weekdayData = data || getEffective(group);
+    var items = weekdayData.filter(function (row) {
+      return !isPastRow(row, today);
+    });
+    if (!items.length) {
+      items = weekdayData;
+    }
+    container.textContent = "";
+
+    var wrapper = el("div", { className: "schedule-scroll" });
+    var table = el("table", { className: "schedule-table" });
+
+    var colgroup = el("colgroup");
+    ["c-date", "c-chair", "c-talk", "c-talk", "c-talk", "c-fs", "c-fs", "c-fs", "c-fs", "c-prayer"].forEach(function (name) {
+      colgroup.appendChild(el("col", { className: name }));
+    });
+    table.appendChild(colgroup);
+
+    var thead = el("thead");
+    var tr0 = el("tr");
+    tr0.appendChild(headerCell("th", ["날짜", "Ngày"], { rowspan: 2, className: "col-date" }));
+    tr0.appendChild(headerCell("th", ["사회 및\n기도", "Chủ tọa và\ncầu nguyện"], { rowspan: 2, className: "col-chair" }));
+    tr0.appendChild(headerCell("th", ["성경에 담긴 보물", "KHO BÁU TỪ KINH THÁNH"], { colspan: 3, className: "group-treasure" }));
+    tr0.appendChild(headerCell("th", ["야외 봉사에 힘쓰십시오", "CẢI THIỆN THÁNH CHỨC"], { colspan: 4, className: "group-fs" }));
+    tr0.appendChild(headerCell("th", ["기도", "Cầu nguyện"], { rowspan: 2, className: "col-prayer" }));
+    thead.appendChild(tr0);
+
+    var tr1 = el("tr");
+    tr1.appendChild(headerCell("th", ["연설", "Bài giảng"], { className: "group-treasure" }));
+    tr1.appendChild(headerCell("th", ["보물\n찾기", "Viên ngọc"], { className: "group-treasure" }));
+    tr1.appendChild(headerCell("th", ["성경\n낭독", "Đọc KT"], { className: "group-treasure" }));
+    ["4", "5", "6", "7"].forEach(function (n) {
+      tr1.appendChild(headerCell("th", [n], { className: "group-fs" }));
+    });
+    thead.appendChild(tr1);
+    table.appendChild(thead);
+
+    var tbody = el("tbody");
+    items.forEach(function (row) {
+      var tr = el("tr");
+      tr.appendChild(dateCell(row, "weekday"));
+      appendWeekdayRow(tr, row);
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+
+    wrapper.appendChild(table);
+    container.appendChild(wrapper);
+    stickHeader(table);
+  }
+
+  /* 주중 모임 + 주말 모임을 날짜순 하나의 표로 렌더링 */
+  function renderTable(container, data, group) {
+    if (!container) return;
+    group = group || getCurrentGroup();
+    var weekdayData = data || getEffective(group);
     var weekendData = getEffectiveWeekend(group);
+    if (!weekendData || weekendData.length === 0) {
+      renderWeekdayTable(container, weekdayData, group);
+      return;
+    }
+    var today = new Date();
+    today.setHours(0, 0, 0, 0);
     var allMerged = mergeMeetings(weekdayData, weekendData, today);
     var items = allMerged.filter(function (item) {
       return item.time >= today.getTime();
@@ -1413,6 +1341,7 @@
     saveWeekend: saveWeekend,
     reset: reset,
     renderTable: renderTable,
+    renderWeekdayTable: renderWeekdayTable,
     filterUpcoming: filterUpcoming
   };
 })(window);
