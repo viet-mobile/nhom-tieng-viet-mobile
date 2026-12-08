@@ -62,8 +62,7 @@
         "chị Mai(쩐응옥마이 자매)"
       ],
       "fs6": [
-        "chị Tâm(김소영 자매)",
-        "chị Thương(김영임 자매)"
+        "anh Lý(송제홍 형제)"
       ],
       "fs7": [],
       "closing": "anh Trường(김종현 형제)"
@@ -140,8 +139,7 @@
         "chị Duyên(이재순 자매)"
       ],
       "fs6": [
-        "chị Hiền(원혜진 자매)",
-        "chị Bích(김수민 자매)"
+        "anh Minh(이종명 형제)"
       ],
       "fs7": [],
       "closing": "anh Huy(한상현 형제)"
@@ -159,15 +157,15 @@
       "reading": "anh Phước(김동주 형제)",
       "fs4": [
         "chị Vy(이서희 자매)",
-        "em Thanh(김예나 자매)"
+        "chị Tâm(김소영 자매)"
       ],
       "fs5": [
         "chị Ngọc(이주옥 자매)",
         "chị Mai(쩐응옥마이 자매)"
       ],
       "fs6": [
-        "em Nga(이제아 자매)",
-        "chị Tâm(김소영 자매)"
+        "chị Hiền(원혜진 자매)",
+        "chị Bích(김수민 자매)"
       ],
       "fs7": [],
       "closing": "anh Pháp(김종배 형제)"
@@ -192,8 +190,8 @@
         "chị Bích(김수민 자매)"
       ],
       "fs6": [
-        "anh Dũng(박철현 형제)",
-        "anh Duy(박준우 형제)"
+        "em Vui(이제희 자매)",
+        "em Thanh(김예나 자매)"
       ],
       "fs7": [],
       "closing": "anh Huy(한상현 형제)"
@@ -236,11 +234,10 @@
       "chairman": "anh Trường(김종현 형제)",
       "opening_prayer": "anh Đạo(한도희 형제)",
       "talk": "anh Duy(박준우 형제)",
-      "gems": "anh Dũng(박철현 형제)",
+      "gems": "anh Phước(김동주 형제)",
       "reading": "anh Huy(한상현 형제)",
       "fs4": [
-        "chị Châu(최영주 자매)",
-        "chị Bích(김수민 자매)"
+        "anh Dũng(박철현 형제)"
       ],
       "fs5": [
         "em Du(한정우 형제)",
@@ -288,13 +285,13 @@
       "opening_prayer": "anh Tín(김재윤 형제)",
       "talk": "anh Bình(김한빈 형제)",
       "gems": "anh Huy(한상현 형제)",
-      "reading": "anh Phước(김동주 형제)",
+      "reading": "anh Dũng(박철현 형제)",
       "fs4": [
         "chị Vy(이서희 자매)",
         "chị Duyên(이재순 자매)"
       ],
       "fs5": [
-        "em Vui(이제희 자매)",
+        "chị Châu(최영주 자매)",
         "chị Bích(김수민 자매)"
       ],
       "fs6": [
