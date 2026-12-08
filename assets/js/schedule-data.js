@@ -155,8 +155,7 @@
         "chị Bích(김수민 자매)"
       ],
       "fs6": [
-        "em Vui(이제희 자매)",
-        "em Thanh(김예나 자매)"
+        "anh Lý(송제홍 형제)"
       ],
       "fs7": [],
       "closing": "anh Duy(박준우 형제)"
