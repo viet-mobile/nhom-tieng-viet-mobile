@@ -172,8 +172,7 @@
       "gems": "anh Pháp(김종배 형제)",
       "reading": "anh Đạo(한도희 형제)",
       "fs4": [
-        "chị Xuân(최미순 자매)",
-        "em Thanh(김예나 자매)"
+        "anh Duy(박준우 형제)"
       ],
       "fs5": [
         "em Na(박유나 자매)",
@@ -184,7 +183,7 @@
         "chị Tâm(김소영 자매)"
       ],
       "fs7": [
-        "em Vui(이제희 자매)",
+        "chị Xuân(최미순 자매)",
         "chị Duyên(이재순 자매)"
       ],
       "closing": "anh Trường(김종현 형제)"
@@ -225,7 +224,7 @@
       "gems": "anh Hiếu(박정환 형제)",
       "reading": "anh Tín(김재윤 형제)",
       "fs4": [
-        "chị Hoa(유계화 자매)",
+        "em Vui(이제희 자매)",
         "em Thanh(김예나 자매)"
       ],
       "fs5": [
