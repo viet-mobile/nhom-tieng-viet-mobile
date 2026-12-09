@@ -104,7 +104,7 @@
         "chị Duyên(이재순 자매)"
       ],
       "fs6": [
-        "anh Minh(이종명 형제)"
+        "anh Huấn(김대훈 형제)"
       ],
       "fs7": [],
       "closing": "anh Huy(한상현 형제)"
@@ -207,7 +207,7 @@
         "anh Huấn(김대훈 형제)"
       ],
       "fs6": [
-        "anh Minh(이종명 형제)"
+        "anh Bình(김한빈 형제)"
       ],
       "fs7": [],
       "closing": "anh Bình(김한빈 형제)"
