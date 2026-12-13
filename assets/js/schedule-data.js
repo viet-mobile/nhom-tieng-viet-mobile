@@ -84,9 +84,7 @@
       "weekday": "토요일",
       "special": null,
       "reading": "anh Đạo(한도희 형제)",
-      "fs4": [
-        "anh Duy(박준우 형제)"
-      ],
+      "fs4": [],
       "fs5": [
         "chị Mai(쩐응옥마이 자매)",
         "em Na(박유나 자매)"
@@ -131,7 +129,7 @@
         "em Thanh(김예나 자매)"
       ],
       "fs5": [
-        "em Na(박유나 자매)",
+        "chị Châu(최영주 자매)",
         "chị Mai(쩐응옥마이 자매)"
       ],
       "fs6": [
