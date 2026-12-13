@@ -66,7 +66,7 @@
       "reading": "anh Hiếu(박정환 형제)",
       "fs4": [
         "chị Quyên(서주연 자매)",
-        "chị Duyên(이재순 자매)"
+        "chị Mai(쩐응옥마이 자매)"
       ],
       "fs5": [
         "chị Hoa(유계화 자매)",
