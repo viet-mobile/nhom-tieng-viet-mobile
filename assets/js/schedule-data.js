@@ -106,7 +106,7 @@
       "special": null,
       "reading": "anh Huy(한상현 형제)",
       "fs4": [
-        "anh Dũng(박철현 형제)"
+        "anh Tín(김재윤 형제)"
       ],
       "fs5": [
         "em Du(한정우 형제)",
@@ -123,7 +123,7 @@
       "year": 2027,
       "weekday": "토요일",
       "special": null,
-      "reading": "anh Tín(김재윤 형제)",
+      "reading": "anh Dũng(박철현 형제)",
       "fs4": [
         "em Vui(이제희 자매)",
         "em Thanh(김예나 자매)"
