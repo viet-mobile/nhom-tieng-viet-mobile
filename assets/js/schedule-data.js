@@ -861,6 +861,20 @@
     return td;
   }
 
+  /* 전주: "1월2일 토" 한 줄 + 그 아래 "1월4일~10일 주 과제 수행" (다음 월~일 주간) */
+  function jeonjuDateCell(row) {
+    var td = el("td", { className: "col-date" });
+    var d = new Date(row.year, row.month - 1, row.day);
+    var dow = ["일", "월", "화", "수", "목", "금", "토"][d.getDay()];
+    td.appendChild(document.createTextNode(row.month + "월" + row.day + "일 " + dow));
+    var start = new Date(d.getFullYear(), d.getMonth(), d.getDate() + (8 - d.getDay()) % 7 + (d.getDay() === 1 ? 7 : 0));
+    var end = new Date(start.getFullYear(), start.getMonth(), start.getDate() + 6);
+    var range = (start.getMonth() + 1) + "월" + start.getDate() + "일~" +
+      (end.getMonth() === start.getMonth() ? "" : (end.getMonth() + 1) + "월") + end.getDate() + "일";
+    td.appendChild(el("span", { className: "cell-note", text: range + " 주 과제 수행" }));
+    return td;
+  }
+
   function isPastRow(row, today) {
     var rowDate = new Date(row.year || today.getFullYear(), row.month - 1, row.day);
     return rowDate < today;
@@ -1063,8 +1077,8 @@
 
     if (group === "jeonju") {
       colgroup = el("colgroup");
-      ["c-date", "c-talk", "c-fs", "c-fs", "c-fs", "c-fs"].forEach(function (name) {
-        colgroup.appendChild(el("col", { className: name }));
+      ["c-date", "c-talk", "c-fs", "c-fs", "c-fs", "c-fs"].forEach(function (name, i) {
+        colgroup.appendChild(el("col", { className: name, style: "width:" + (i === 0 ? "22%" : i === 1 ? "16%" : "15.5%") }));
       });
       table.appendChild(colgroup);
       var jt = el("thead");
@@ -1083,7 +1097,7 @@
       var jb = el("tbody");
       items.forEach(function (row) {
         var jtr = el("tr");
-        jtr.appendChild(dateCell(row, "weekday"));
+        jtr.appendChild(jeonjuDateCell(row));
         appendWeekdayRow(jtr, row, group);
         jb.appendChild(jtr);
       });
