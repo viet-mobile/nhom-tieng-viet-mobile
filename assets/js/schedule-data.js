@@ -17,83 +17,11 @@
   /* ---- 전주 베트남어 집단 (Jeonju) 일정 데이터 ---- */
   var JEONJU_WEEKDAY_SCHEDULE = [
     {
-      "month": 12,
-      "day": 8,
-      "year": 2026,
-      "weekday": "화요일",
-      "special": null,
-      "chairman": "",
-      "opening_prayer": "",
-      "talk": "",
-      "gems": "",
-      "reading": "",
-      "fs4": [],
-      "fs5": [],
-      "fs6": [],
-      "fs7": [],
-      "closing": ""
-    },
-    {
-      "month": 12,
-      "day": 15,
-      "year": 2026,
-      "weekday": "화요일",
-      "special": null,
-      "chairman": "",
-      "opening_prayer": "",
-      "talk": "",
-      "gems": "",
-      "reading": "",
-      "fs4": [],
-      "fs5": [],
-      "fs6": [],
-      "fs7": [],
-      "closing": ""
-    },
-    {
-      "month": 12,
-      "day": 22,
-      "year": 2026,
-      "weekday": "화요일",
-      "special": null,
-      "chairman": "",
-      "opening_prayer": "",
-      "talk": "",
-      "gems": "",
-      "reading": "",
-      "fs4": [],
-      "fs5": [],
-      "fs6": [],
-      "fs7": [],
-      "closing": ""
-    },
-    {
-      "month": 12,
-      "day": 29,
-      "year": 2026,
-      "weekday": "화요일",
-      "special": null,
-      "chairman": "",
-      "opening_prayer": "",
-      "talk": "",
-      "gems": "",
-      "reading": "",
-      "fs4": [],
-      "fs5": [],
-      "fs6": [],
-      "fs7": [],
-      "closing": ""
-    },
-    {
       "month": 1,
-      "day": 5,
+      "day": 2,
       "year": 2027,
-      "weekday": "화요일",
+      "weekday": "토요일",
       "special": null,
-      "chairman": "anh Bình(김한빈 형제)",
-      "opening_prayer": "anh Dũng(박철현 형제)",
-      "talk": "anh Trường(김종현 형제)",
-      "gems": "anh Đạo(한도희 형제)",
       "reading": "anh Pháp(김종배 형제)",
       "fs4": [
         "anh Tín(김재윤 형제)",
@@ -106,19 +34,14 @@
       "fs6": [
         "anh Huấn(김대훈 형제)"
       ],
-      "fs7": [],
-      "closing": "anh Huy(한상현 형제)"
+      "fs7": []
     },
     {
       "month": 1,
-      "day": 12,
+      "day": 9,
       "year": 2027,
-      "weekday": "화요일",
+      "weekday": "토요일",
       "special": null,
-      "chairman": "anh Huấn(김대훈 형제)",
-      "opening_prayer": "anh Đạo(한도희 형제)",
-      "talk": "anh Bình(김한빈 형제)",
-      "gems": "anh Minh(이종명 형제)",
       "reading": "anh Phước(김동주 형제)",
       "fs4": [
         "chị Vy(이서희 자매)",
@@ -132,19 +55,14 @@
         "chị Hiền(원혜진 자매)",
         "chị Bích(김수민 자매)"
       ],
-      "fs7": [],
-      "closing": "anh Pháp(김종배 형제)"
+      "fs7": []
     },
     {
       "month": 1,
-      "day": 19,
+      "day": 16,
       "year": 2027,
-      "weekday": "화요일",
+      "weekday": "토요일",
       "special": null,
-      "chairman": "anh Phong(최찬호 형제)",
-      "opening_prayer": "anh Phước(김동주 형제)",
-      "talk": "anh Huấn(김대훈 형제)",
-      "gems": "anh Tín(김재윤 형제)",
       "reading": "anh Hiếu(박정환 형제)",
       "fs4": [
         "chị Quyên(서주연 자매)",
@@ -157,19 +75,14 @@
       "fs6": [
         "anh Lý(송제홍 형제)"
       ],
-      "fs7": [],
-      "closing": "anh Duy(박준우 형제)"
+      "fs7": []
     },
     {
       "month": 1,
-      "day": 26,
+      "day": 23,
       "year": 2027,
-      "weekday": "화요일",
+      "weekday": "토요일",
       "special": null,
-      "chairman": "anh Duy(박준우 형제)",
-      "opening_prayer": "anh Tín(김재윤 형제)",
-      "talk": "anh Phong(최찬호 형제)",
-      "gems": "anh Pháp(김종배 형제)",
       "reading": "anh Đạo(한도희 형제)",
       "fs4": [
         "anh Duy(박준우 형제)"
@@ -185,19 +98,14 @@
       "fs7": [
         "chị Xuân(최미순 자매)",
         "chị Duyên(이재순 자매)"
-      ],
-      "closing": "anh Trường(김종현 형제)"
+      ]
     },
     {
-      "month": 2,
-      "day": 2,
+      "month": 1,
+      "day": 30,
       "year": 2027,
-      "weekday": "화요일",
+      "weekday": "토요일",
       "special": null,
-      "chairman": "anh Trường(김종현 형제)",
-      "opening_prayer": "anh Hiếu(박정환 형제)",
-      "talk": "anh Duy(박준우 형제)",
-      "gems": "anh Phước(김동주 형제)",
       "reading": "anh Huy(한상현 형제)",
       "fs4": [
         "anh Dũng(박철현 형제)"
@@ -209,19 +117,14 @@
       "fs6": [
         "anh Bình(김한빈 형제)"
       ],
-      "fs7": [],
-      "closing": "anh Bình(김한빈 형제)"
+      "fs7": []
     },
     {
       "month": 2,
-      "day": 9,
+      "day": 6,
       "year": 2027,
-      "weekday": "화요일",
+      "weekday": "토요일",
       "special": null,
-      "chairman": "anh Bình(김한빈 형제)",
-      "opening_prayer": "anh Minh(이종명 형제)",
-      "talk": "anh Trường(김종현 형제)",
-      "gems": "anh Hiếu(박정환 형제)",
       "reading": "anh Tín(김재윤 형제)",
       "fs4": [
         "em Vui(이제희 자매)",
@@ -235,19 +138,14 @@
         "chị Thương(김영임 자매)",
         "chị Tâm(김소영 자매)"
       ],
-      "fs7": [],
-      "closing": "anh Huấn(김대훈 형제)"
+      "fs7": []
     },
     {
       "month": 2,
-      "day": 16,
+      "day": 13,
       "year": 2027,
-      "weekday": "화요일",
+      "weekday": "토요일",
       "special": null,
-      "chairman": "anh Huấn(김대훈 형제)",
-      "opening_prayer": "anh Lý(송제홍 형제)",
-      "talk": "anh Bình(김한빈 형제)",
-      "gems": "anh Huy(한상현 형제)",
       "reading": "anh Dũng(박철현 형제)",
       "fs4": [
         "chị Vy(이서희 자매)",
@@ -260,8 +158,7 @@
       "fs6": [
         "em Du(한정우 형제)"
       ],
-      "fs7": [],
-      "closing": "anh Phong(최찬호 형제)"
+      "fs7": []
     }
   ];
 
@@ -1092,7 +989,7 @@
     tr.appendChild(nameCell(row.closing));
   }
 
-  function appendWeekdayRow(tr, row) {
+  function appendWeekdayRow(tr, row, group) {
     tr.className = "row-weekday";
     if (row.event) {
       var eventTd = el("td", { className: "schedule-event", colspan: 9 });
@@ -1111,6 +1008,15 @@
         }
       }
       tr.appendChild(eventTd);
+      return;
+    }
+    if (group === "jeonju") {
+      /* 전주: 사회·기도, 연설, 보물 찾기, 마치는 기도 칸 없음 */
+      tr.appendChild(nameCell(row.reading, "cell-treasure"));
+      tr.appendChild(multiCell(row.fs4));
+      tr.appendChild(multiCell(row.fs5));
+      tr.appendChild(multiCell(row.fs6));
+      tr.appendChild(multiCell(row.fs7));
       return;
     }
     if (row.opening_prayer && row.opening_prayer !== row.chairman) {
@@ -1156,6 +1062,39 @@
     ["c-date", "c-chair", "c-talk", "c-talk", "c-talk", "c-fs", "c-fs", "c-fs", "c-fs", "c-prayer"].forEach(function (name) {
       colgroup.appendChild(el("col", { className: name }));
     });
+
+    if (group === "jeonju") {
+      colgroup = el("colgroup");
+      ["c-date", "c-talk", "c-fs", "c-fs", "c-fs", "c-fs"].forEach(function (name) {
+        colgroup.appendChild(el("col", { className: name }));
+      });
+      table.appendChild(colgroup);
+      var jt = el("thead");
+      var jr0 = el("tr");
+      jr0.appendChild(headerCell("th", ["날짜", "Ngày"], { rowspan: 2, className: "col-date" }));
+      jr0.appendChild(headerCell("th", ["성경에 담긴 보물", "KHO BÁU TỪ KINH THÁNH"], { className: "group-treasure" }));
+      jr0.appendChild(headerCell("th", ["야외 봉사에 힘쓰십시오", "CẢI THIỆN THÁNH CHỨC"], { colspan: 4, className: "group-fs" }));
+      jt.appendChild(jr0);
+      var jr1 = el("tr");
+      jr1.appendChild(headerCell("th", ["성경\n낭독", "Đọc KT"], { className: "group-treasure" }));
+      ["4", "5", "6", "7"].forEach(function (n) {
+        jr1.appendChild(headerCell("th", [n], { className: "group-fs" }));
+      });
+      jt.appendChild(jr1);
+      table.appendChild(jt);
+      var jb = el("tbody");
+      items.forEach(function (row) {
+        var jtr = el("tr");
+        jtr.appendChild(dateCell(row, "weekday"));
+        appendWeekdayRow(jtr, row, group);
+        jb.appendChild(jtr);
+      });
+      table.appendChild(jb);
+      wrapper.appendChild(table);
+      container.appendChild(wrapper);
+      stickHeader(table);
+      return;
+    }
     table.appendChild(colgroup);
 
     var thead = el("thead");
