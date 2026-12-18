@@ -338,7 +338,7 @@
       talkKo: "미정 (JW스트림)",
       talkVi: "chưa biết",
       speaker: "김명건 (Giám thị vòng quanh)",
-      wtConductor: "김현일 (Bảo)", wtReader: "", wtReaderCustom: ["봉강", "Bài giảng công tác"], wtNote: "낭독 없음\nKhông đọc bài", closing: "김명건 (Giám thị vòng quanh)" },
+      wtConductor: "김현일 (Bảo)", wtReader: "", wtReaderCustom: ["봉강", "Bài giảng công tác"], wtReaderName: "정훈", wtNote: "낭독 없음\nKhông đọc bài", closing: "정훈" },
     { month: 1, day: 3, year: 2027,
       chairman: "최재호 (Tín)",
       talkKo: "미정 (JW스트림)",
@@ -368,13 +368,13 @@
       talkKo: "미정 (JW스트림)",
       talkVi: "chưa biết",
       speaker: "미정 (chưa biết)",
-      wtConductor: "김현일 (Bảo)", wtReader: "최찬 (Kiên)", closing: "정명훈 (Huân)" },
+      wtConductor: "김현일 (Bảo)", wtReader: "최찬 (Kiên)", closing: "이주복 (Trung)" },
     { month: 2, day: 7, year: 2027,
       chairman: "이주복 (Trung)", talkVietnamese: true,
       talkKo: "당신은 하느님을 얼마나 잘 아는가?",
       talkVi: "Bạn biết Đức Chúa Trời rõ đến mức nào?",
       speaker: "정명훈 (Huân)",
-      wtConductor: "김현일 (Bảo)", wtReader: "정명훈 (Huân)", closing: "정명훈 (Huân)" },
+      wtConductor: "김현일 (Bảo)", wtReader: "최찬 (Kiên)", closing: "정명훈 (Huân)" },
     { month: 2, day: 14, year: 2027,
       chairman: "최찬 (Kiên)",
       talkKo: "미정 (JW스트림)",
@@ -974,6 +974,11 @@
       var custom = el("td", { colspan: 2, className: "cell-weekend" });
       custom.appendChild(document.createTextNode(row.wtReaderCustom[0]));
       custom.appendChild(el("span", { className: "th-vi", text: row.wtReaderCustom[1] }));
+      if (row.wtReaderName) {
+        var nameEl = el("span", { className: "cell-note" });
+        appendNameLines(nameEl, row.wtReaderName);
+        custom.appendChild(nameEl);
+      }
       tr.appendChild(custom);
     } else {
       tr.appendChild(labelledName(["낭독", "Đọc bài"], 2, row.wtReader));
