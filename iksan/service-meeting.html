@@ -169,6 +169,13 @@
         <span class="ko-text"><strong>자매가 사회해야 할 때:</strong> 머리 덮개를 쓰고 보통 앉아서 사회하며, 가르치는 인상을 주지 않으면서 토의를 시작합니다. 다른 침례받은 자매가 기도할 때도 머리 덮개를 씁니다.</span>
       </p>
     </div>
+
+    <div class="info-card bubble asym-sm box-c6" style="margin-top:0.75rem;">
+      <p class="bilingual" style="margin:0; font-size:0.93rem;">
+        <span class="vi-text"><strong>Tài liệu tham khảo trên JW.ORG / WOL.JW.ORG:</strong> Có thể kết hợp sách mỏng <em>Tình yêu thương giúp đào tạo môn đồ</em> (Phần 1: Bắt đầu cuộc trò chuyện — Quan tâm, Tự nhiên, Nhân từ, Khiêm nhường, Tế nhị, Dạn dĩ) và <em>Tài liệu cho Buổi họp</em> để luyện tập lời trình bày thực tế.</span>
+        <span class="ko-text"><strong>JW.ORG / WOL.JW.ORG 참고 자료:</strong> 「사람들을 사랑하고 제자로 삼으십시오」(1부: 대화 시작하기 — 관심, 자연스러움, 친절, 겸손, 존중심, 담대함) 및 「생활과 봉사 집회 교재」의 대화 방법 제안을 함께 활용해 실제적인 대화를 연습할 수 있습니다.</span>
+      </p>
+    </div>
   </section>
 
   <section id="lich-52-tuan" class="content-section" aria-labelledby="weeks-heading">
@@ -204,7 +211,7 @@
 </footer>
 
 <script>window.FORCE_GROUP = "iksan";</script>
-<script src="../assets/js/service-meeting-data.js?v=20261227_01"></script>
+<script src="../assets/js/service-meeting-data.js?v=20261227_02"></script>
 <script src="../assets/js/main.js?v=20261128_02"></script>
 <script>
 (function () {
@@ -261,7 +268,7 @@
       var hay = [
         w.catVi, w.catKo, w.topicVi, w.topicKo,
         w.scriptureVi, w.scriptureKo, w.scriptureNoteVi, w.scriptureNoteKo,
-        w.materialVi, w.materialKo, w.tipVi, w.tipKo, String(w.week)
+        w.materialVi, w.materialKo, w.sampleVi, w.sampleKo, w.tipVi, w.tipKo, String(w.week)
       ].join(" ").toLowerCase();
       return hay.indexOf(q) !== -1;
     });
@@ -310,6 +317,19 @@
       var matBody = makeBilingual(w.materialVi, w.materialKo, "p");
       matBody.style.margin = "0";
       card.appendChild(matBody);
+
+      if (w.sampleVi || w.sampleKo) {
+        var smpBox = document.createElement("div");
+        smpBox.className = "sm-scripture-box";
+        var smpLabel = makeBilingual("💬 Gợi ý trò chuyện thực tế", "💬 실제 대화 제안", "div", "bilingual-inline sm-block-label");
+        smpLabel.style.marginTop = "0";
+        smpBox.appendChild(smpLabel);
+        var smpBody = makeBilingual(w.sampleVi || "", w.sampleKo || "", "p");
+        smpBody.style.margin = "0.2rem 0 0";
+        smpBody.style.fontSize = "0.94rem";
+        smpBox.appendChild(smpBody);
+        card.appendChild(smpBox);
+      }
 
       var tipLabel = makeBilingual("💡 Gợi ý áp dụng", "💡 실천 포인트", "div", "bilingual-inline sm-block-label");
       card.appendChild(tipLabel);
