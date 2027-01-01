@@ -32,7 +32,7 @@
         "chị Duyên(이재순 자매)"
       ],
       "fs6": [
-        "anh Huấn(김대훈 형제)"
+        "anh Duy(박준우 형제)"
       ],
       "fs7": []
     },
@@ -207,7 +207,7 @@
     {month: 1, day: 7, year: 2027, weekday: null, special: null, chairman: "최재호 (Tín)", talk: "이주복 (Trung)", gems: "정명훈 (Huân)", reading: "비디오 (Video)", fs4: ["비디오 (Video)"], fs5: ["비디오 (Video)"], fs6: ["비디오 (Video)"], fs7: []},
     {month: 1, day: 14, year: 2027, weekday: null, special: null, chairman: "정명훈 (Huân)", talk: "김현일 (Bảo)", gems: "최재호 (Tín)", reading: "이주복 (Trung)", fs4: ["비디오 (Video)"], fs5: ["비디오 (Video)"], fs6: ["비디오 (Video)"], fs7: []},
     {month: 1, day: 21, year: 2027, weekday: null, special: null, chairman: "이주복 (Trung)", talk: "정명훈 (Huân)", gems: "김현일 (Bảo)", reading: "비디오 (Video)", fs4: ["비디오 (Video)"], fs5: ["비디오 (Video)"], fs6: ["비디오 (Video)"], fs7: []},
-    {month: 1, day: 28, year: 2027, weekday: null, special: null, chairman: "김현일 (Bảo)", talk: "비디오 (Video)", gems: "이주복 (Trung)", reading: "최재호 (Tín)", fs4: ["정명훈(Huân)","이주복(Trung)"], fs5: ["정수진(Thơm)","이윤서(Luyến)"], fs6: ["오기숙(Lan)","서민아(Hà)"], fs7: []},
+    {month: 1, day: 28, year: 2027, weekday: null, special: null, chairman: "김현일 (Bảo)", talk: "비디오 (Video)", gems: "이주복 (Trung)", reading: "최재호 (Tín)", fs4: ["김현일(Bảo)"], fs5: ["정명훈(Huân)","이주복(Trung)"], fs6: ["정수진(Thơm)","김가영(Vân)"], fs7: ["오기숙(Lan)","서민아(Hà)"]},
     {month: 2, day: 4, year: 2027, weekday: null, special: null, chairman: "정명훈 (Huân)", talk: "이주복 (Trung)", gems: "김현일 (Bảo)", reading: "비디오 (Video)", fs4: ["비디오 (Video)"], fs5: ["비디오 (Video)"], fs6: ["비디오 (Video)"], fs7: []},
     {month: 2, day: 11, year: 2027, weekday: null, special: null, chairman: "최재호 (Tín)", talk: "비디오 (Video)", gems: "정명훈 (Huân)", reading: "김민우 (Vũ)", fs4: ["비디오 (Video)"], fs5: ["비디오 (Video)"], fs6: ["비디오 (Video)"], fs7: []},
     {month: 2, day: 18, year: 2027, weekday: null, special: null, chairman: "이주복 (Trung)", talk: "정명훈 (Huân)", gems: "최재호 (Tín)", reading: "비디오 (Video)", fs4: ["비디오 (Video)"], fs5: ["비디오 (Video)"], fs6: ["비디오 (Video)"], fs7: []},
